@@ -1,4 +1,6 @@
 # DefiLlama
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fdefillama-app.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fdefillama-app?ref=badge_shield)
+
 
 [DefiLlama](https://defillama.com) is the leading DeFi analytics and insights platform, providing comprehensive data on total value locked (TVL), yields, stablecoins, and more across all blockchain ecosystems.
 
@@ -67,3 +69,6 @@ Join the conversation and stay up to date:
 ## License
 
 [GPL-3.0](./LICENSE)
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fdefillama-app.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fdefillama-app?ref=badge_large)
